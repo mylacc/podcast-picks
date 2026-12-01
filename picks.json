@@ -905,6 +905,42 @@
       "published": "2026-11-30",
       "timely": true,
       "why": "Gavekal's co-founder argues chip export controls backfired, pushing China's trade surplus from about $250 billion to $1.3 trillion and speeding its drive for self-sufficiency. He reads Washington's handling of Nvidia and Jensen Huang as the US adopting Beijing-style state capitalism, and warns that when governments pick winners, valuation multiples and earnings have historically shrunk. Also covers China's K-shaped economy and a growing split on China inside the US government."
+    },
+    {
+      "date": "2026-12-01",
+      "rank": 1,
+      "show": "Risk Parity Radio",
+      "search": "Risk Parity Radio",
+      "title": "Episode 555: A Property And Casualty Insurance Company Extravaganza, Ratcheting Withdrawal Strategies, And Portfolio Reviews As Of November 27, 2026",
+      "match": "Episode 555",
+      "published": "2026-11-29",
+      "timely": false,
+      "episode_url": "https://www.buzzsprout.com/1228499/episodes/20194045-episode-555-a-property-and-casualty-insurance-company-extravaganza-ratcheting-withdrawal-strategies-and-portfolio-reviews-as-of-november-27-2026",
+      "why": "Frank Vasquez makes the case for property and casualty insurers as a lower-correlation diversifier and partial inflation hedge, with a warning about overfitting when backtesting hand-picked baskets. He also walks through a Kitces-style spending ratchet that lets early retirees raise withdrawals after strong markets, plus the usual sample portfolio reviews. Evergreen."
+    },
+    {
+      "date": "2026-12-01",
+      "rank": 2,
+      "show": "The Rob Berger Show",
+      "feed_url": "https://feeds.buzzsprout.com/1051513.rss",
+      "title": "RBS 269: Are Index Funds Too Risky Now That They're Packed With AI Stocks? (FQF)",
+      "match": "RBS 269",
+      "published": "2026-11-27",
+      "timely": false,
+      "episode_url": "https://www.buzzsprout.com/1051513/episodes/20147360-rbs-269-are-index-funds-too-risky-now-that-they-re-packed-with-ai-stocks-fqf",
+      "why": "A Five Question Friday on whether AI concentration makes total market index funds too risky, why a TIPS fund's yield differs from the yields on individual TIPS, how to think about asset allocation after taxes, and why retirement planning tools disagree on Monte Carlo results. Evergreen."
+    },
+    {
+      "date": "2026-12-01",
+      "rank": 3,
+      "show": "The Rob Berger Show",
+      "feed_url": "https://feeds.buzzsprout.com/1051513.rss",
+      "title": "RBS 268: The 3 Kinds of Guaranteed Retirement Income (And Why You Rarely Get All Three)",
+      "match": "RBS 268",
+      "published": "2026-11-25",
+      "timely": false,
+      "episode_url": "https://www.buzzsprout.com/1051513/episodes/20147395-rbs-268-the-3-kinds-of-guaranteed-retirement-income-and-why-you-rarely-get-all-three",
+      "why": "Rob Berger separates three guarantees, a fixed payment, payment for life, and protection from inflation, and grades Social Security, pensions, single premium immediate annuities and TIPS ladders against them, showing why most income sources deliver only one or two. Evergreen."
     }
   ]
 }
