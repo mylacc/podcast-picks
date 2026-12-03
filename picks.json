@@ -941,6 +941,42 @@
       "timely": false,
       "episode_url": "https://www.buzzsprout.com/1051513/episodes/20147395-rbs-268-the-3-kinds-of-guaranteed-retirement-income-and-why-you-rarely-get-all-three",
       "why": "Rob Berger separates three guarantees, a fixed payment, payment for life, and protection from inflation, and grades Social Security, pensions, single premium immediate annuities and TIPS ladders against them, showing why most income sources deliver only one or two. Evergreen."
+    },
+    {
+      "date": "2026-12-02",
+      "rank": 1,
+      "show": "Animal Spirits",
+      "search": "Animal Spirits Podcast",
+      "title": "Talk Your Book: From Bonds to Buffers",
+      "match": "From Bonds to Buffers",
+      "published": "2026-11-30",
+      "timely": false,
+      "episode_url": "https://awealthofcommonsense.com/2026/11/talk-your-book-from-bonds-to-buffers/",
+      "why": "A sponsored Talk Your Book: Ben Carlson and Andrew Nelson of Innovator on the boom in buffer and structured-outcome ETFs, why income funds are in demand, and the pitch for using buffers and autocallable income funds in place of some bonds. Covers diversifying across autocallable tenors and how different buffer levels held up in the early November sell-off. Worth hearing for how these products work, with the usual caution that the guest is selling them. Evergreen."
+    },
+    {
+      "date": "2026-12-03",
+      "rank": 1,
+      "show": "Excess Returns",
+      "itunes_id": 1490296778,
+      "title": "The Catalyst That Could Break the Bubble | GMO's John Pease on Who Pays for the Biggest IPOs Ever",
+      "match": "John Pease",
+      "published": "2026-12-02",
+      "timely": true,
+      "episode_url": "https://podcasts.apple.com/us/podcast/the-catalyst-that-could-break-the-bubble-gmos-john/id1490296778?i=1000805295070",
+      "why": "GMO's John Pease argues that a wave of mega IPOs, with names like SpaceX, Anthropic and OpenAI, plus hyperscaler share issuance could push US stocks down even if the AI thesis is right, because index funds and fixed allocations leave few free buyers. GMO's work finds each 1% rise in equity supply has been followed by roughly a 4% drop in market value over the next year, and it now expects the selling from lockup expiries to stretch over about three years. Also covers why AI competition may reward customers more than shareholders, and US versus international stocks."
+    },
+    {
+      "date": "2026-12-03",
+      "rank": 2,
+      "show": "The Rob Berger Show",
+      "feed_url": "https://feeds.buzzsprout.com/1051513.rss",
+      "title": "RBS 270: I Stress-Tested a Real 25-Year Withdrawal Plan. Here's Where It Broke",
+      "match": "RBS 270",
+      "published": "2026-12-01",
+      "timely": false,
+      "episode_url": "https://www.buzzsprout.com/1051513/episodes/20210319-rbs-270-i-stress-tested-a-real-25-year-withdrawal-plan-here-s-where-it-broke",
+      "why": "A 19-minute stress test of a real listener's 25-year plan at a 7% withdrawal rate, run through the free FICalc calculator, showing the conditions under which a rate that high can work and where it breaks. Evergreen."
     }
   ]
 }

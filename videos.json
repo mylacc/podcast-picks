@@ -297,6 +297,18 @@
       "timely": true,
       "summary": "Patrick Boyle's weekly video on Washington's growing hand in Nvidia and the AI chip business, and what state involvement in Silicon Valley's biggest winner means for investors.",
       "why": "A sceptical, finance-literate take on government and the AI trade that pairs well with the Odd Lots episode with Louis-Vincent Gave. Drew close to a million views in its first day."
+    },
+    {
+      "date": "2026-12-03",
+      "rank": 1,
+      "channel": "Nanalyze",
+      "video_id": "2xWvjYURadc",
+      "title": "Vanguard's New Report is a Reality Check for Investors",
+      "published": "2026-12-01",
+      "duration": "15:00",
+      "timely": false,
+      "summary": "Nanalyze looks at Vanguard's latest outlook report and what it implies for investors' return expectations.",
+      "why": "A short, sober take on a major fund house's outlook, useful for calibrating expected returns."
     }
   ]
 }
