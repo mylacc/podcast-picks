@@ -977,6 +977,30 @@
       "timely": false,
       "episode_url": "https://www.buzzsprout.com/1051513/episodes/20210319-rbs-270-i-stress-tested-a-real-25-year-withdrawal-plan-here-s-where-it-broke",
       "why": "A 19-minute stress test of a real listener's 25-year plan at a 7% withdrawal rate, run through the free FICalc calculator, showing the conditions under which a rate that high can work and where it breaks. Evergreen."
+    },
+    {
+      "date": "2026-12-04",
+      "rank": 1,
+      "show": "Risk Parity Radio",
+      "search": "Risk Parity Radio",
+      "title": "Episode 556: The Struggles Of An Executrix, Avoiding Magical Thinking With Cherry-Picked Crystal Balls, And Looking At SDMF Again",
+      "match": "Episode 556",
+      "published": "2026-12-02",
+      "timely": false,
+      "episode_url": "https://www.buzzsprout.com/1228499/episodes/20216919-episode-556-the-struggles-of-an-executrix-avoiding-magical-thinking-with-cherry-picked-crystal-balls-and-looking-at-sdmf-again",
+      "why": "Frank Vasquez argues long Treasuries belong at about 20% of a portfolio as recession insurance, not 40%, and that bond backtests starting in 1980 are cherry-picked: an honest test must include the 1960s and 1970s rate rise. He suggests planning around the worst starting decades (the 1930s, 1970s and early 2000s) and notes Testfolio's simulated Treasury and STRIPS data back to the 1960s. He also revisits SDMF, whose swap structure may be more tax-efficient than DBMF in a taxable account, though its all-in cost is near 0.9% once the index fee is counted. Evergreen."
+    },
+    {
+      "date": "2026-12-04",
+      "rank": 2,
+      "show": "Odd Lots",
+      "search": "Odd Lots Bloomberg",
+      "title": "Ezra Klein on Bottlenecks and the AI Boom",
+      "match": "Ezra Klein on Bottlenecks",
+      "published": "2026-12-03",
+      "timely": true,
+      "episode_url": "https://podcasts.apple.com/us/podcast/ezra-klein-on-bottlenecks-and-the-ai-boom/id1056200096?i=1000805435435",
+      "why": "Ezra Klein argues AI could crack famous math problems and still barely move measured productivity, because the payoff needs changes in the physical world that permitting and institutions keep slow. Touches on Chad Jones's weak-link idea that output is capped by the slowest step, and on whether voters will accept software replacing whole categories of jobs, which the capex case depends on. Also covers AI safety and the human need for inefficiency."
     }
   ]
 }

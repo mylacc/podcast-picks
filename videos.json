@@ -309,6 +309,18 @@
       "timely": false,
       "summary": "Nanalyze looks at Vanguard's latest outlook report and what it implies for investors' return expectations.",
       "why": "A short, sober take on a major fund house's outlook, useful for calibrating expected returns."
+    },
+    {
+      "date": "2026-12-04",
+      "rank": 1,
+      "channel": "Excess Returns",
+      "video_id": "HjNq5n1TlA8",
+      "title": "The Bubble No One Can Let Pop | Harris Kupperman on What AI Spending Is Hiding in the Economy",
+      "published": "2026-12-03",
+      "duration": "1:02:54",
+      "timely": true,
+      "summary": "Harris Kupperman of Praetorian Capital on how much of today's economic growth depends on AI spending, and why the people funding it have every reason to keep the boom going.",
+      "why": "A sceptic's view of what the AI capex wave is masking in the wider economy, a useful counterweight to the bull case."
     }
   ]
 }
