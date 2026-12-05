@@ -1001,6 +1001,30 @@
       "timely": true,
       "episode_url": "https://podcasts.apple.com/us/podcast/ezra-klein-on-bottlenecks-and-the-ai-boom/id1056200096?i=1000805435435",
       "why": "Ezra Klein argues AI could crack famous math problems and still barely move measured productivity, because the payoff needs changes in the physical world that permitting and institutions keep slow. Touches on Chad Jones's weak-link idea that output is capped by the slowest step, and on whether voters will accept software replacing whole categories of jobs, which the capex case depends on. Also covers AI safety and the human need for inefficiency."
+    },
+    {
+      "date": "2026-12-05",
+      "rank": 1,
+      "show": "The Meb Faber Show",
+      "search": "The Meb Faber Show",
+      "title": "Altimeter's Thomas Reiner: The Stock Comp Problem Wall Street Ignores | #659",
+      "match": "Reiner",
+      "published": "2026-12-04",
+      "timely": false,
+      "episode_url": "https://www.themebfabershow.com/episodes/QvtYNXt3Yy7",
+      "why": "Altimeter's Thomas Reiner argues stock-based compensation is a hidden drag on tech returns that Wall Street's adjusted earnings ignore, drawing on dilution across roughly 140 tech companies. He explains why buybacks don't fix dilution and how the AI talent war is pushing stock comp higher at big tech. The first half is the part worth hearing; the second half turns to robotaxis and why airlines sell miles to banks. Evergreen."
+    },
+    {
+      "date": "2026-12-05",
+      "rank": 2,
+      "show": "All-In",
+      "itunes_id": 1502871393,
+      "title": "Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy",
+      "match": "Jensen Grilled",
+      "published": "2026-12-04",
+      "timely": true,
+      "episode_url": "https://podcasts.apple.com/us/podcast/jensen-grilled-nvidia-under-fire-encryption-panic-warren/id1502871393?i=1000805794249",
+      "why": "The hosts look back on Warren Buffett's legacy and lessons, then cover Jensen Huang's return to Nvidia, the contentious hearings around it and the market's reaction, chip policy, and the debate over whether AI could break today's encryption."
     }
   ]
 }
