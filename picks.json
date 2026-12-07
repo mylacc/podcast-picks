@@ -1049,6 +1049,42 @@
       "timely": true,
       "episode_url": "https://podcasts.apple.com/sg/podcast/first-friday-tribute-to-warren-buffet-the-oracle-of-omaha/id1079598542",
       "why": "Paula Pant's monthly economy roundup: the show reports November payrolls fell by 6,000 with sharp downward revisions, unemployment dipped to 4% only because the labor force shrank, PCE inflation at 3.8%, and a Fed widely expected to hike at its December 9 meeting. The inflation and rate segment runs from about 37:06 to 49:15. Also covers a new charitable deduction for people who take the standard deduction ($1,000 single, $2,000 joint). The first 27 minutes are a Buffett tribute."
+    },
+    {
+      "date": "2026-12-07",
+      "rank": 1,
+      "show": "Excess Returns",
+      "itunes_id": 1490296778,
+      "title": "Last Call: Andy Constan, Ben Hunt, Aahan Menon and Brent Kochuba on the Bank of Nvidia, the Wealth Effect and What Happens When the Dip Can't Be Bought",
+      "match": "Bank of Nvidia",
+      "published": "2026-12-06",
+      "timely": true,
+      "episode_url": "https://podcasts.apple.com/us/podcast/last-call-andy-constan-ben-hunt-aahan-menon-and-brent/id1490296778?i=1000806005436",
+      "why": "A roundtable on whether a short run of stock losses can change how households spend and how companies raise money. Aahan Menon asks whether an S&P 500 stuck near 7,000 to 7,200 starts squeezing household finances, Ben Hunt describes the 'Bank of Nvidia' money loop between Nvidia and the neocloud firms that buy its chips and why he changed his own tech trade, and Andy Constan explains how earnings can disappoint without a recession."
+    },
+    {
+      "date": "2026-12-07",
+      "rank": 2,
+      "show": "Risk Parity Radio",
+      "search": "Risk Parity Radio",
+      "title": "Episode 557: Managing Retirement Portfolios Efficiently Across Multiple Account Types, Tax Considerations, And Portfolio Reviews As Of December 4, 2026",
+      "match": "Episode 557",
+      "published": "2026-12-06",
+      "timely": false,
+      "episode_url": "https://www.buzzsprout.com/1228499/episodes/20230316-episode-557-managing-retirement-portfolios-efficiently-across-multiple-account-types-tax-considerations-and-portfolio-reviews-as-of-december-4-2026",
+      "why": "Frank Vasquez on running one portfolio across taxable, tax-deferred and Roth accounts. He covers splitting an IRA so a 72(t) payment plan covers only the slice you need and laddering several 72(t)s for access before 59½, and argues an early 6% draw from tax-deferred accounts to shrink future RMDs and IRMAA works only if the bracket, ACA and NIIT thresholds are managed every year. He also pushes back on international stocks on the view that the dollar stays strong. Evergreen."
+    },
+    {
+      "date": "2026-12-07",
+      "rank": 3,
+      "show": "Odd Lots",
+      "search": "Odd Lots Bloomberg",
+      "title": "Why Everyone Is Sounding the Alarm About Post-Quantum Cryptography",
+      "match": "Post-Quantum",
+      "published": "2026-12-07",
+      "timely": true,
+      "episode_url": "https://podcasts.apple.com/us/podcast/why-everyone-is-sounding-the-alarm-about-post-quantum/id1056200096?i=1000806137331",
+      "why": "Computer scientist Gorjan Alagic explains how internet encryption works and why advances in AI and quantum computing threaten it, following the NSA report and the joint statement from the big AI and cloud companies, and asks whether crypto assets stay secure. Not an investing episode, but a clear primer on a fast-moving story."
     }
   ]
 }
