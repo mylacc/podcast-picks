@@ -1085,6 +1085,18 @@
       "timely": true,
       "episode_url": "https://podcasts.apple.com/us/podcast/why-everyone-is-sounding-the-alarm-about-post-quantum/id1056200096?i=1000806137331",
       "why": "Computer scientist Gorjan Alagic explains how internet encryption works and why advances in AI and quantum computing threaten it, following the NSA report and the joint statement from the big AI and cloud companies, and asks whether crypto assets stay secure. Not an investing episode, but a clear primer on a fast-moving story."
+    },
+    {
+      "date": "2026-12-08",
+      "rank": 1,
+      "show": "The Rob Berger Show",
+      "feed_url": "https://feeds.buzzsprout.com/1051513.rss",
+      "title": "RBS 271: Drops of 50% Are Coming. Why I'd Stay Invested Anyway (FQF)",
+      "match": "RBS 271",
+      "published": "2026-12-04",
+      "timely": false,
+      "episode_url": "https://www.buzzsprout.com/1051513/episodes/20224480-rbs-271-drops-of-50-are-coming-why-i-d-stay-invested-anyway-fqf",
+      "why": "A Five Question Friday: whether to keep a large lump sum invested after a market drop, whether the fund matters for a Roth conversion, what to check before moving a bond fund like BND into a three-year CD, claiming Social Security early versus waiting until 70, and balancing security with enjoying life while healthy. Anchored by the case for staying invested through 50% drawdowns. Evergreen."
     }
   ]
 }
