@@ -369,6 +369,18 @@
       "timely": true,
       "summary": "Nanalyze on an unglamorous way to protect a portfolio if the AI trade unwinds.",
       "why": "A short, practical take on defending against an AI-led sell-off."
+    },
+    {
+      "date": "2026-12-10",
+      "rank": 1,
+      "channel": "Bogleheads",
+      "video_id": "txiUPBlJhZE",
+      "title": "Bogleheads® Chapter Series – Investing in Marketable Treasury Securities with an Emphasis on TIPS",
+      "published": "2026-12-09",
+      "duration": "2:02:02",
+      "timely": false,
+      "summary": "A Bogleheads chapter presentation on buying marketable Treasury securities, with a focus on TIPS: how they work, how to buy them and how investors use them.",
+      "why": "A long, detailed reference session on Treasuries and TIPS from the Bogleheads community. Evergreen."
     }
   ]
 }

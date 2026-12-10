@@ -1097,6 +1097,29 @@
       "timely": false,
       "episode_url": "https://www.buzzsprout.com/1051513/episodes/20224480-rbs-271-drops-of-50-are-coming-why-i-d-stay-invested-anyway-fqf",
       "why": "A Five Question Friday: whether to keep a large lump sum invested after a market drop, whether the fund matters for a Roth conversion, what to check before moving a bond fund like BND into a three-year CD, claiming Social Security early versus waiting until 70, and balancing security with enjoying life while healthy. Anchored by the case for staying invested through 50% drawdowns. Evergreen."
+    },
+    {
+      "date": "2026-12-10",
+      "rank": 1,
+      "show": "Excess Returns",
+      "itunes_id": 1490296778,
+      "title": "Has the Bond Market Hit Its AI Limit? | Why a $5B Bond Manager Owns No AI Debt",
+      "match": "AI Limit",
+      "published": "2026-12-09",
+      "timely": true,
+      "why": "Osterweis's John Sheehan explains why his $5 billion bond fund owns no AI debt: he sees hyperscaler bonds as stock-like risk for bond-like returns. He puts investment-grade issuance above $2 trillion this year with up to $2.5 trillion expected in 2027, and argues the credit cycle is in its late innings."
+    },
+    {
+      "date": "2026-12-10",
+      "rank": 2,
+      "show": "Money For the Rest of Us",
+      "search": "Money For the Rest of Us",
+      "title": "570: Should You Invest in Autocallable ETFs?",
+      "match": "Autocallable",
+      "published": "2026-12-09",
+      "timely": false,
+      "episode_url": "https://moneyfortherestofus.com/570-autocallable-etfs/",
+      "why": "David Stein takes apart autocallable ETFs: expect stock-like returns rather than the headline coupon, and treat the protection barrier as a cliff, not a cushion. He walks through a backtest to 1993 to show how these products behave in different markets. Evergreen."
     }
   ]
 }
