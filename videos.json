@@ -381,6 +381,18 @@
       "timely": false,
       "summary": "A Bogleheads chapter presentation on buying marketable Treasury securities, with a focus on TIPS: how they work, how to buy them and how investors use them.",
       "why": "A long, detailed reference session on Treasuries and TIPS from the Bogleheads community. Evergreen."
+    },
+    {
+      "date": "2026-12-11",
+      "rank": 1,
+      "channel": "Erin Talks Money",
+      "video_id": "76-BPxOqu58",
+      "title": "Wall Street Is Warning About Another Lost Decade. Should You Worry?",
+      "published": "2026-12-10",
+      "duration": "24:13",
+      "timely": true,
+      "summary": "Erin Talks Money on Wall Street forecasts of a lost decade for US stocks and what they mean for long-term investors.",
+      "why": "A plain-spoken look at the low-return forecasts making the rounds this month."
     }
   ]
 }

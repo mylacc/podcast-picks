@@ -1120,6 +1120,30 @@
       "timely": false,
       "episode_url": "https://moneyfortherestofus.com/570-autocallable-etfs/",
       "why": "David Stein takes apart autocallable ETFs: expect stock-like returns rather than the headline coupon, and treat the protection barrier as a cliff, not a cushion. He walks through a backtest to 1993 to show how these products behave in different markets. Evergreen."
+    },
+    {
+      "date": "2026-12-11",
+      "rank": 1,
+      "show": "Rational Reminder",
+      "search": "Rational Reminder",
+      "title": "How Fidelity Builds its Factor ETFs (Bobby Barnes) | #439",
+      "match": "Bobby Barnes",
+      "published": "2026-12-10",
+      "timely": false,
+      "episode_url": "https://rationalreminder.ca/podcast/439",
+      "why": "Bobby Barnes, head of Fidelity's Quantitative Index Solutions group, explains how Fidelity chooses and tests factor signals, its four measures of value, and how factors are weighted and combined. He is openly sceptical of the size factor and of whether factor premiums persist, and covers momentum turnover, single-factor versus multifactor funds, and how Fidelity differs from academically oriented firms. Evergreen."
+    },
+    {
+      "date": "2026-12-11",
+      "rank": 2,
+      "show": "The Meb Faber Show",
+      "search": "The Meb Faber Show",
+      "title": "Meb's Year End Outlook: From Buffett's Legacy to 2027 (Radio Show) | #660",
+      "match": "Year End Outlook",
+      "published": "2026-12-10",
+      "timely": true,
+      "episode_url": "https://mebfaber.com/2026/12/10/market-outlook-2027/",
+      "why": "Meb Faber's year-end outlook: Buffett's legacy, the concentration risk of a handful of mega caps dominating the S&P 500, global valuations and where value may sit outside the US, what the four-year cycle has meant for small caps heading into a new year, and the tax hit from year-end capital gains distributions in mutual funds."
     }
   ]
 }
