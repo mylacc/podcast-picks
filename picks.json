@@ -1144,6 +1144,30 @@
       "timely": true,
       "episode_url": "https://mebfaber.com/2026/12/10/market-outlook-2027/",
       "why": "Meb Faber's year-end outlook: Buffett's legacy, the concentration risk of a handful of mega caps dominating the S&P 500, global valuations and where value may sit outside the US, what the four-year cycle has meant for small caps heading into a new year, and the tax hit from year-end capital gains distributions in mutual funds."
+    },
+    {
+      "date": "2026-12-12",
+      "rank": 1,
+      "show": "Odd Lots",
+      "search": "Odd Lots Bloomberg",
+      "title": "How Bloomberg Economics Built a Totally New Way to Track Inflation",
+      "match": "Totally New Way to Track Inflation",
+      "published": "2026-12-10",
+      "timely": true,
+      "episode_url": "https://podcasts.apple.com/us/podcast/how-bloomberg-economics-built-a-totally-new-way-to/id1056200096?i=1000806738860",
+      "why": "Anna Wong, Bloomberg Economics' chief US economist, explains the Bloomberg Price Project, an inflation index built from alternative data such as USDA surveys, vehicle transactions and rental listings. Covers how it compares with the official CPI, the debate over hedonic quality adjustments, and what has been happening at the Bureau of Labor Statistics."
+    },
+    {
+      "date": "2026-12-12",
+      "rank": 2,
+      "show": "The Rob Berger Show",
+      "feed_url": "https://feeds.buzzsprout.com/1051513.rss",
+      "title": "RBS 274: He Retired With $1 Million in 2000. By 2008, Half of It Was Gone. (FQF)",
+      "match": "RBS 274",
+      "published": "2026-12-11",
+      "timely": false,
+      "episode_url": "https://www.buzzsprout.com/1051513/episodes/20244629-rbs-274-he-retired-with-1-million-in-2000-by-2008-half-of-it-was-gone-fqf",
+      "why": "A Five Question Friday that opens with a worst-case history lesson: a retiree with $1 million at the 2000 market peak, a 90/10 portfolio and 4% withdrawals, followed through the lost decade to 2008, plus four more listener questions. Evergreen."
     }
   ]
 }
