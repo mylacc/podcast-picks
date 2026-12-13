@@ -405,6 +405,18 @@
       "timely": false,
       "summary": "A financial planner walks through a retirement withdrawal method he argues is more accurate than fixed-percentage rules.",
       "why": "A short explainer on withdrawal strategy beyond the 4% rule. Evergreen."
+    },
+    {
+      "date": "2026-12-13",
+      "rank": 1,
+      "channel": "Rob Berger",
+      "video_id": "Qx4_rt8Hfus",
+      "title": "I Built a Free 4% Rule Calculator",
+      "published": "2026-12-12",
+      "duration": "11:36",
+      "timely": false,
+      "summary": "Rob Berger walks through a free calculator he built for testing the 4% rule.",
+      "why": "A practical look at sizing retirement withdrawals with the 4% rule, from a channel focused on retirement planning. Evergreen."
     }
   ]
 }

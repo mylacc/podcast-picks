@@ -1168,6 +1168,43 @@
       "timely": false,
       "episode_url": "https://www.buzzsprout.com/1051513/episodes/20244629-rbs-274-he-retired-with-1-million-in-2000-by-2008-half-of-it-was-gone-fqf",
       "why": "A Five Question Friday that opens with a worst-case history lesson: a retiree with $1 million at the 2000 market peak, a 90/10 portfolio and 4% withdrawals, followed through the lost decade to 2008, plus four more listener questions. Evergreen."
+    },
+    {
+      "date": "2026-12-13",
+      "rank": 1,
+      "show": "The Compound and Friends",
+      "search": "The Compound and Friends",
+      "title": "Tom Lee says \"This is it.\"",
+      "match": "Tom Lee says",
+      "published": "2026-12-11",
+      "timely": true,
+      "episode_url": "https://podcasts.thecompoundnews.com/show/TCAF/tom-lee-says-this-is-it/",
+      "why": "A live edition recorded on Broadway with Fundstrat's Tom Lee: his 2027 outlook and bull case for the S&P 500, whether the market has already bottomed, the Fed's next move, the AI investment cycle and the Nvidia versus Cisco comparison, the sectors he favours, and a portfolio draft for 2027."
+    },
+    {
+      "date": "2026-12-13",
+      "rank": 2,
+      "show": "BiggerPockets Money",
+      "search": "BiggerPockets Money",
+      "title": "How AI Could Reshape the Economy and the Future of Work (J Scott)",
+      "match": "Reshape the Economy",
+      "published": "2026-12-11",
+      "timely": true,
+      "episode_url": "https://biggerpocketsmoney.com/podcast/how-ai-could-reshape-the-economy-and-the-future-of-work-j-scott/",
+      "why": "Investor J Scott with Mindy Jensen and Scott Trench on AI spending and market concentration in the S&P 500, dot-com comparisons, whether AI pushes prices up or down, fewer entry-level hires versus new openings for solo businesses, risks to SaaS companies, effects on real estate, and regulation."
+    },
+    {
+      "date": "2026-12-13",
+      "rank": 3,
+      "show": "At Any Rate",
+      "itunes_id": 1481423053,
+      "search": "At Any Rate J.P. Morgan",
+      "title": "US CPI & TIPS: You can check out any time you like, but...",
+      "match": "check out any time you like",
+      "published": "2026-12-12",
+      "timely": true,
+      "episode_url": "https://atanyrate.podbean.com/e/us-cpi-tips-you-can-check-out-any-time-you-like-but/",
+      "why": "J.P. Morgan's Harry Downie (US rates strategy) and Abiel Reinhart (US economic research) on the latest US CPI release and what it means for TIPS and inflation breakevens. A short 17-minute episode recorded December 10."
     }
   ]
 }
