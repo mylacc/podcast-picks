@@ -1241,6 +1241,42 @@
       "timely": true,
       "episode_url": "https://podcasts.apple.com/us/podcast/excess-returns/id1490296778",
       "why": "Cameron Dawson and Dave Nadig on what a normal market looks like while tech falls and dip buyers keep showing up. Dawson on chip stocks that look cheap on low P/E ratios before earnings estimates get cut, the argument that automatic retirement contributions now help set prices, and how Bitcoin ETF holders behaved in the fall. The last 15 minutes are holiday chat."
+    },
+    {
+      "date": "2026-12-17",
+      "rank": 1,
+      "show": "Excess Returns",
+      "itunes_id": 1490296778,
+      "title": "Tech Is Cheaper Than the S&P | Liz Ann Sonders on Why Earnings Estimates May Be Next to Fall",
+      "match": "Tech Is Cheaper Than the S",
+      "published": "2026-12-16",
+      "timely": true,
+      "episode_url": "https://excessreturnspod.substack.com/p/tech-is-cheaper-than-the-s-and-p",
+      "why": "Schwab's Liz Ann Sonders on her 2027 outlook: how a diversified portfolio can still carry heavy exposure to AI infrastructure spending across stocks, bonds and private credit, the gap between record corporate profit share and record-low worker compensation share, inflation, the Fed, rising Treasury yields and stocks, and weighing the costs and taxes of rebalancing against the size of a portfolio shift."
+    },
+    {
+      "date": "2026-12-17",
+      "rank": 2,
+      "show": "Risk Parity Radio",
+      "search": "Risk Parity Radio",
+      "title": "Episode 560: Choosing Advisors (Financial And Otherwise), Learning To Identify Financial Services Marketing And Media Hype, And Some Reverse Glide Path Questions",
+      "match": "Episode 560",
+      "published": "2026-12-16",
+      "timely": false,
+      "episode_url": "https://www.buzzsprout.com/1228499/episodes/20286272-episode-560-choosing-advisors-financial-and-otherwise-learning-to-identify-financial-services-marketing-and-media-hype-and-some-reverse-glide-path-questions",
+      "why": "Listener emails on whether a flat-fee advisor adds value for pre-retirees and retirees, how to prioritise and keep estate planning documents current, spotting financial services marketing and media hype, and questions on reverse glide paths. Evergreen."
+    },
+    {
+      "date": "2026-12-17",
+      "rank": 3,
+      "show": "Rational Reminder",
+      "search": "Rational Reminder",
+      "title": "Fees, Financial Plans, and the DIY Investor Trap (Robb Engen) | #440",
+      "match": "Robb Engen",
+      "published": "2026-12-17",
+      "timely": false,
+      "episode_url": "https://rationalreminder.ca/podcast/440",
+      "why": "Advice-only planner Robb Engen on how advice-only planning differs from assets-under-management advice and which investors suit each model, plus listener questions on whether rebalancing an all-equity portfolio is an active bet. In the second half a retired physician describes 30 years of investing with a 100% equity allocation. Evergreen."
     }
   ]
 }
