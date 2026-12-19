@@ -1301,6 +1301,30 @@
       "timely": true,
       "episode_url": "https://podcasts.apple.com/us/podcast/what-a-major-compute-buyer-is-seeing-in-the-market-right-now/id1056200096?i=1000808004200",
       "why": "Erik Bernhardsson, co-founder and CEO of Modal, which buys GPU compute from other providers including neoclouds and resells quick access to it. Covers the GPU rental market, who Modal's customers are, rising demand for open-source models, and whether chip prices are falling."
+    },
+    {
+      "date": "2026-12-19",
+      "rank": 1,
+      "show": "Excess Returns",
+      "itunes_id": 1490296778,
+      "title": "The Five Poisons for Stocks in 2027 | Andy Constan on Why the Sell-Off Was Only Step One",
+      "match": "Five Poisons",
+      "published": "2026-12-18",
+      "timely": true,
+      "episode_url": "https://excessreturnspod.substack.com/p/the-five-poisons-for-stocks-in-2027",
+      "why": "Andy Constan of Damped Spring expects a churning market through 2027 and lays out five pressures on stocks: the cost of financing the AI buildout, rates staying high, 2027 earnings forecasts that have not been cut, a Fed more willing to raise rates, and tighter conditions as consumers spend down savings. Also covers how he builds a portfolio meant to hold up across scenarios, and why AI borrowing may shift from tech giants to the businesses using it."
+    },
+    {
+      "date": "2026-12-19",
+      "rank": 2,
+      "show": "Odd Lots",
+      "search": "Odd Lots Bloomberg",
+      "title": "Goldman's Hatzius and Snider on What Stocks and the Economy Will Do in 2027",
+      "match": "Hatzius and Snider",
+      "published": "2026-12-18",
+      "timely": true,
+      "episode_url": "https://omny.fm/shows/odd-lots/goldmans-hatzius-and-snider-on-what-stocks-and-the-economy-will-do-in-2027",
+      "why": "Goldman Sachs chief economist Jan Hatzius and chief US equity strategist Ben Snider look back on a volatile 2026, the ups and downs of the AI trade and productivity gains, and give their outlook for 2027, including an expectation of much lower inflation next year."
     }
   ]
 }
