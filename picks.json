@@ -1325,6 +1325,18 @@
       "timely": true,
       "episode_url": "https://omny.fm/shows/odd-lots/goldmans-hatzius-and-snider-on-what-stocks-and-the-economy-will-do-in-2027",
       "why": "Goldman Sachs chief economist Jan Hatzius and chief US equity strategist Ben Snider look back on a volatile 2026, the ups and downs of the AI trade and productivity gains, and give their outlook for 2027, including an expectation of much lower inflation next year."
+    },
+    {
+      "date": "2026-12-20",
+      "rank": 1,
+      "show": "The Meb Faber Show",
+      "search": "The Meb Faber Show",
+      "title": "Judy Ganes on the Cocoa Crash, El Niño and Why Weather Beats Currencies | #662",
+      "match": "Judy Ganes",
+      "published": "2026-12-19",
+      "timely": false,
+      "episode_url": "https://podcasts.apple.com/us/podcast/the-meb-faber-show/id1128955736",
+      "why": "Soft commodities specialist Judy Ganes on cocoa's run from about $2,500 to $12,000 a ton and its collapse, why weather, crop disease, stockpiles and the lag before new trees bear fruit matter more than currencies over time, and how high prices fixed themselves by cutting demand. Evergreen."
     }
   ]
 }
