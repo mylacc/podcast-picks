@@ -1337,6 +1337,18 @@
       "timely": false,
       "episode_url": "https://podcasts.apple.com/us/podcast/the-meb-faber-show/id1128955736",
       "why": "Soft commodities specialist Judy Ganes on cocoa's run from about $2,500 to $12,000 a ton and its collapse, why weather, crop disease, stockpiles and the lag before new trees bear fruit matter more than currencies over time, and how high prices fixed themselves by cutting demand. Evergreen."
+    },
+    {
+      "date": "2026-12-21",
+      "rank": 1,
+      "show": "Excess Returns",
+      "itunes_id": 1490296778,
+      "title": "The Strangest Market Stats of 2026 | Ben Carlson",
+      "match": "Strangest Market Stats",
+      "published": "2026-12-20",
+      "timely": true,
+      "episode_url": "https://excessreturnspod.substack.com/p/the-strangest-market-stats-of-2026",
+      "why": "Ben Carlson on 2026's odd numbers: S&P 500 earnings up more than 30% while prices went roughly flat, Nvidia cut in half yet only an ordinary index correction as money rotated into value, staples and equal weight, tech's forward P/E down about 45%, and S&P 500 Value trading at a higher forward P/E than Growth for the first time in about 20 years. Also a new paper finding retirees with advisors hold 30 to 40 points more in stocks, his view that retirees need 60% to 80% in stocks to beat inflation, why higher rates shield many boomers but hit younger households, and how much prediction-market volume is sports betting."
     }
   ]
 }
