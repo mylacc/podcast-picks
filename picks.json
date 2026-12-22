@@ -1349,6 +1349,18 @@
       "timely": true,
       "episode_url": "https://excessreturnspod.substack.com/p/the-strangest-market-stats-of-2026",
       "why": "Ben Carlson on 2026's odd numbers: S&P 500 earnings up more than 30% while prices went roughly flat, Nvidia cut in half yet only an ordinary index correction as money rotated into value, staples and equal weight, tech's forward P/E down about 45%, and S&P 500 Value trading at a higher forward P/E than Growth for the first time in about 20 years. Also a new paper finding retirees with advisors hold 30 to 40 points more in stocks, his view that retirees need 60% to 80% in stocks to beat inflation, why higher rates shield many boomers but hit younger households, and how much prediction-market volume is sports betting."
+    },
+    {
+      "date": "2026-12-22",
+      "rank": 1,
+      "show": "Bogleheads On Investing",
+      "search": "Bogleheads On Investing",
+      "title": "Mike Piper, CPA on Household Cybersecurity: Episode 101",
+      "match": "Mike Piper",
+      "published": "2026-12-20",
+      "timely": false,
+      "episode_url": "https://boglecenter.net/mike-piper-cpa-on-household-cybersecurity-bogleheads-on-investing-episode-101/",
+      "why": "Mike Piper on cybersecurity for investors: brokerages generally reimburse fraud on their side but not losses after someone shares a password or one-time code. Covers fraud using newly opened accounts to pull transfers, passkey-only sign-in, limiting what AI tools can see, protecting a phone number against carrier port-outs and SIM swaps, and keeping passkeys on physical security keys. Evergreen."
     }
   ]
 }
