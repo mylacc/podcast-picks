@@ -1361,6 +1361,18 @@
       "timely": false,
       "episode_url": "https://boglecenter.net/mike-piper-cpa-on-household-cybersecurity-bogleheads-on-investing-episode-101/",
       "why": "Mike Piper on cybersecurity for investors: brokerages generally reimburse fraud on their side but not losses after someone shares a password or one-time code. Covers fraud using newly opened accounts to pull transfers, passkey-only sign-in, limiting what AI tools can see, protecting a phone number against carrier port-outs and SIM swaps, and keeping passkeys on physical security keys. Evergreen."
+    },
+    {
+      "date": "2026-12-23",
+      "rank": 1,
+      "show": "Animal Spirits",
+      "search": "Animal Spirits Podcast",
+      "title": "Talk Your Book: How to Improve the 60/40 Portfolio",
+      "match": "Improve the 60/40",
+      "published": "2026-12-21",
+      "timely": false,
+      "episode_url": "https://awealthofcommonsense.com/2026/12/talk-your-book-how-to-improve-the-60-40-portfolio/",
+      "why": "Ben Carlson with JD Gardner of Aptus Capital Advisors on using options to manage risk in a 60/40 portfolio and ways to take more equity risk within it, plus the competitive ETF landscape and the roles of allocation and security selection. A sponsored episode, so it makes the fund company's case; Money For the Rest of Us episode 571 offers a counterpoint that option income payouts are not the same as total return. Evergreen."
     }
   ]
 }
