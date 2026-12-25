@@ -1409,6 +1409,30 @@
       "timely": true,
       "episode_url": "https://excessreturnspod.substack.com/p/the-math-doesnt-work-what-ends-the",
       "why": "Value managers Bill and Cole Smead argue that AI infrastructure spending can help consumers and still disappoint shareholders, because supply catches up once enough money pours in, as it did with fiber and refineries. Covers how heavy tech borrowing may push long Treasury yields up, the top 20 stocks' share of the S&P 500 against the dot-com peak, oil producers' stronger balance sheets, and how a data center slowdown might hit households differently than 2008. They hold oil and homebuilder stocks, so they argue their own book."
+    },
+    {
+      "date": "2026-12-25",
+      "rank": 1,
+      "show": "Rational Reminder",
+      "search": "Rational Reminder",
+      "title": "The Retirement Risks Canadians Aren't Planning For (Pierre-Carl Michaud) | #441",
+      "match": "Michaud",
+      "published": "2026-12-24",
+      "timely": false,
+      "episode_url": "https://rationalreminder.ca/podcast/441",
+      "why": "Pierre-Carl Michaud, an HEC Montréal economist who studies retirement, on why drawing savings down is harder than building them, why economic models usually favour annuitizing part of one's savings, and the chance of needing long-term care. Care costs and pension rules discussed are Canadian. Evergreen."
+    },
+    {
+      "date": "2026-12-25",
+      "rank": 2,
+      "show": "Excess Returns",
+      "itunes_id": 1490296778,
+      "title": "He Wrote the Bible on Options Trading. Euan Sinclair's Warning Isn't the Crash People Expect",
+      "match": "Sinclair",
+      "published": "2026-12-24",
+      "timely": false,
+      "episode_url": "https://podcasts.apple.com/us/podcast/excess-returns/id1490296778",
+      "why": "Options author Euan Sinclair on telling a genuine risk premium from real mispricing, what could go wrong with same-day (0DTE) options, and why many covered call funds are run badly. Sinclair works for Hull Tactical and promotes its fund. Mostly evergreen."
     }
   ]
 }
