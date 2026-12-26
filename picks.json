@@ -1433,6 +1433,30 @@
       "timely": false,
       "episode_url": "https://podcasts.apple.com/us/podcast/excess-returns/id1490296778",
       "why": "Options author Euan Sinclair on telling a genuine risk premium from real mispricing, what could go wrong with same-day (0DTE) options, and why many covered call funds are run badly. Sinclair works for Hull Tactical and promotes its fund. Mostly evergreen."
+    },
+    {
+      "date": "2026-12-26",
+      "rank": 1,
+      "show": "Excess Returns",
+      "itunes_id": 1490296778,
+      "title": "The AI Losers That Aren't | Ben Preston on Dot-Com Lessons, AI Debt and Finding Value Outside the US",
+      "match": "Ben Preston",
+      "published": "2026-12-24",
+      "timely": true,
+      "episode_url": "https://excessreturnspod.substack.com/p/full-transcript-ben-preston-on-investing",
+      "why": "Orbis global stock manager Ben Preston on crowded indexes through history (Japan in 1990, tech, media and telecom in 2000, the US now), how much of the AI buildout leans on outside money, and why some written-off software companies with hard-to-replace data may be mispriced. His figures are rough recollections, and he manages active funds."
+    },
+    {
+      "date": "2026-12-26",
+      "rank": 2,
+      "show": "The Meb Faber Show",
+      "search": "The Meb Faber Show",
+      "title": "Eric Balchunas: ETFs Are Eating Asset Management | #663",
+      "match": "Balchunas",
+      "published": "2026-12-25",
+      "timely": false,
+      "episode_url": "https://www.themebfabershow.com/episodes/Kp9ptH90wDR",
+      "why": "Bloomberg ETF analyst Eric Balchunas on the \"bull market subsidy\" keeping mutual funds alive, a predicted wave of fund company mergers in the next bear market, and Vanguard's exchange traded interval fund. Roughly 26:00 to 38:30 is about Bitcoin. Mostly evergreen."
     }
   ]
 }
