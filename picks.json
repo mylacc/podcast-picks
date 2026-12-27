@@ -1457,6 +1457,31 @@
       "timely": false,
       "episode_url": "https://www.themebfabershow.com/episodes/Kp9ptH90wDR",
       "why": "Bloomberg ETF analyst Eric Balchunas on the \"bull market subsidy\" keeping mutual funds alive, a predicted wave of fund company mergers in the next bear market, and Vanguard's exchange traded interval fund. Roughly 26:00 to 38:30 is about Bitcoin. Mostly evergreen."
+    },
+    {
+      "date": "2026-12-27",
+      "rank": 1,
+      "show": "The Boldin Your Money Podcast",
+      "feed_url": "https://api.riverside.com/hosting/aTJ8WXar.rss",
+      "itunes_id": 1333861284,
+      "title": "Building Your Forever Paycheck | With Jean Chatzky (Ep. 116)",
+      "match": "Chatzky",
+      "published": "2026-11-24",
+      "timely": false,
+      "episode_url": "https://www.boldin.com/retirement/podcast-116-jean-chatzky/",
+      "why": "Jean Chatzky on covering essential spending with guaranteed income, starting with Social Security, and investing the rest. She prefers annuities to bond ladders for less aggressive investors. The episode doesn't address inflation's effect on fixed payments, and she is promoting a book. Evergreen."
+    },
+    {
+      "date": "2026-12-27",
+      "rank": 2,
+      "show": "Excess Returns",
+      "itunes_id": 1490296778,
+      "title": "What Everyone Gets Wrong About the 2027 Housing Market",
+      "match": "2027 Housing Market",
+      "published": "2026-12-26",
+      "timely": true,
+      "episode_url": "https://excessreturnspod.substack.com/p/what-everyone-gets-wrong-about-the",
+      "why": "Lawrence Yun, chief economist of the National Association of Realtors, expects roughly flat home sales and prices in 2027 and explains how a stock sell-off or a pullback in AI spending could bring mortgage rates down. His organization benefits when homes sell."
     }
   ]
 }
