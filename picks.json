@@ -1506,6 +1506,32 @@
       "timely": false,
       "episode_url": "https://podcasters.spotify.com/pod/show/excess-returns/episodes/Show-Us-Your-Portfolio--Adam-Butler-and-Corey-Hoffstein-e3v6bsa",
       "why": "Cullen Roche asks fund managers Adam Butler and Corey Hoffstein how they invest their own money: one sits largely in cash, the other diversifies with leverage. Hoffstein sets aside about 30% of assets for known bills, with the next 12 to 18 months in T-bills, and describes a simple three-fund portfolio meant for a surviving spouse. The three funds come from his own firm and use leverage. Evergreen."
+    },
+    {
+      "date": "2026-12-29",
+      "rank": 1,
+      "show": "The Long View",
+      "itunes_id": 1462214964,
+      "search": "The Long View Morningstar",
+      "title": "David Blanchett: Why the Years Before Retirement Can Be So Risky",
+      "match": "Blanchett",
+      "published": "2026-11-17",
+      "timely": false,
+      "episode_url": "https://www.morningstar.com/podcasts/the-long-view/david-blanchett-why-years-before-retirement-can-be-so-risky",
+      "why": "David Blanchett on the risks of the years just before retirement. He likes TIPS ladders but notes they cover a set term, not a lifetime; suggests planning one spending path that keeps up with inflation and one that falls about 2% a year; and points out that no lifetime annuity currently offers an explicit inflation link. Evergreen."
+    },
+    {
+      "date": "2026-12-29",
+      "rank": 2,
+      "show": "The Long View",
+      "itunes_id": 1462214964,
+      "search": "The Long View Morningstar",
+      "title": "Brent Sullivan: The Tax Savings Look Great. How About the Investment?",
+      "match": "Brent Sullivan",
+      "published": "2026-12-22",
+      "timely": false,
+      "episode_url": "https://www.morningstar.com/podcasts/the-long-view/brent-sullivan-tax-savings-look-great-how-about-investment",
+      "why": "Brent Sullivan on judging tax-driven strategies: an investment has to be worth owning before its tax benefits count, direct indexing eventually runs out of losses to harvest, and the borrowing inside newer long-short tax funds is easier to add than to unwind. Evergreen."
     }
   ]
 }
