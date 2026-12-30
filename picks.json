@@ -1532,6 +1532,18 @@
       "timely": false,
       "episode_url": "https://www.morningstar.com/podcasts/the-long-view/brent-sullivan-tax-savings-look-great-how-about-investment",
       "why": "Brent Sullivan on judging tax-driven strategies: an investment has to be worth owning before its tax benefits count, direct indexing eventually runs out of losses to harvest, and the borrowing inside newer long-short tax funds is easier to add than to unwind. Evergreen."
+    },
+    {
+      "date": "2026-12-30",
+      "rank": 1,
+      "show": "Excess Returns",
+      "itunes_id": 1490296778,
+      "title": "What If AI Works and Stocks Go Nowhere? Mark Cooper on Lessons From Market History",
+      "match": "Mark Cooper on Lessons",
+      "published": "2026-12-29",
+      "timely": true,
+      "episode_url": "https://excessreturnspod.substack.com/p/he-studied-market-history-back-to",
+      "why": "Mark Cooper of MAC Alpha Capital Management draws on market history back to the railroad boom and the dot-com era to ask who actually profits from AI, pointing to the copper, electricity and skilled labor data centers need, and how much future growth investors have already paid for. Also covers why he favours international small-cap value over US stocks, how he judges companies in Japan and the UK and management's use of cash, and lessons from Buffett and Munger."
     }
   ]
 }
