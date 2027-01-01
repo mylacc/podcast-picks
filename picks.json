@@ -1569,6 +1569,30 @@
       "timely": false,
       "episode_url": "https://podcasts.apple.com/us/podcast/odd-lots/id1056200096",
       "why": "Longtime Fed watcher Lou Crandall looks back on 44 years of following the Federal Reserve and money markets, and what he learned about how the Fed actually works."
+    },
+    {
+      "date": "2027-01-01",
+      "rank": 1,
+      "show": "Excess Returns",
+      "itunes_id": 1490296778,
+      "title": "We Read Twenty 2027 Market Forecasts So You Don't Have To",
+      "match": "2027 Market Forecasts",
+      "published": "2026-12-31",
+      "timely": true,
+      "episode_url": "https://podcasts.apple.com/us/podcast/excess-returns/id1490296778",
+      "why": "Jack Forehand and Matt Zeigler work through Wall Street's 2027 outlooks: the spread of S&P 500 price targets, the case for Fed rate hikes, and AI capital spending shifting from cash flow to debt. A quick way to see the consensus and where it might be wrong."
+    },
+    {
+      "date": "2027-01-01",
+      "rank": 2,
+      "show": "Rational Reminder",
+      "search": "Rational Reminder",
+      "title": "Saving and Spending for a Better Life | #442",
+      "match": "Saving and Spending for a Better Life",
+      "published": "2026-12-31",
+      "timely": false,
+      "episode_url": "https://rationalreminder.ca/podcast/442",
+      "why": "Ben Felix, Cameron Passmore and Dan Bortolotti question the fixed 10% to 15% savings rule using the life-cycle model and the forced savings of public pensions, then turn to research on spending for happiness: buying time, favouring experiences, giving to others and avoiding social comparison. Evergreen."
     }
   ]
 }
