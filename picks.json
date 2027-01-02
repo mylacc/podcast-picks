@@ -1593,6 +1593,18 @@
       "timely": false,
       "episode_url": "https://rationalreminder.ca/podcast/442",
       "why": "Ben Felix, Cameron Passmore and Dan Bortolotti question the fixed 10% to 15% savings rule using the life-cycle model and the forced savings of public pensions, then turn to research on spending for happiness: buying time, favouring experiences, giving to others and avoiding social comparison. Evergreen."
+    },
+    {
+      "date": "2027-01-02",
+      "rank": 1,
+      "show": "The Meb Faber Show",
+      "search": "The Meb Faber Show",
+      "title": "John Cochrane: Are US Treasuries Still Safe? | #664",
+      "match": "Cochrane",
+      "published": "2027-01-01",
+      "timely": false,
+      "episode_url": "https://podcasts.apple.com/us/podcast/the-meb-faber-show/id1128955736",
+      "why": "Economist John Cochrane explains the fiscal theory of the price level, the idea that a government bond is worth what future surpluses can repay. He contrasts 2020-21 fiscal stimulus with Fed bond buying as drivers of inflation, explains how rate hikes raise deficits when debt is near 100% of GDP, and argues the Fed should bring prices back down after a spike. Evergreen."
     }
   ]
 }
